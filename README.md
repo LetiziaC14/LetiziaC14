@@ -2,7 +2,7 @@
 
 # Hi I'm Letizia!
 
-**Mathematical Engineering · Machine Learning · Applied AI**
+**Mathematical Engineer · Machine Learning · Applied AI**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=8A9B8C&height=3&section=header" width="80%"/>
 
